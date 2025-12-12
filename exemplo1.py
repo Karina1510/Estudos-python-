@@ -1,0 +1,1 @@
+print("seu último dia fácil foi ontem")
